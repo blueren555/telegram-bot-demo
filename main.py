@@ -23,8 +23,15 @@ scope = [
     "https://www.googleapis.com/auth/drive"
 ]
 
-creds = Credentials.from_service_account_file(
-    "credentials.json",
+import os
+import json
+
+google_creds = json.loads(
+    os.getenv("GOOGLE_CREDENTIALS")
+)
+
+creds = Credentials.from_service_account_info(
+    google_creds,
     scopes=scope
 )
 

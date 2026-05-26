@@ -81,7 +81,7 @@ async def help_menu(update: Update, context: ContextTypes.DEFAULT_TYPE):
 • Data Collection Send To You
 • Auto Reply About Some Question
 • Order Management Bot
-• Google Sheets Integration (Coming Soon)
+• Google Sheets Integration
 """
 
     await update.message.reply_text(text)
